@@ -38,7 +38,7 @@ Leo-manuals/
 |---|---|---|---|---|
 | AI · 도구 | **에이전트빌리지 사용 설명서** | 클로드 데스크톱 앱(코드 탭)의 세션들을 RPG 마을 주민으로 보여 주고 주민을 눌러 지시하는 앱의 사용자용 매뉴얼 — 화면 구성·지시 보내기·우체부 붙이기·캐릭터/배경·코덱스·제미나이 주민·폰으로 보기·이웃 빌리지·업데이트·문제 해결·폴더 구조 (HANDOFF.md 기준, A4 6페이지) | [MD 보기](ai-tools/agent-village/에이전트빌리지_사용_설명서.md) | [PDF 보기](ai-tools/agent-village/에이전트빌리지_사용_설명서.pdf) |
 | PC · Windows | **Tele2Drive 무료 클라우드 드라이브 매뉴얼** | Telegram 무료 저장소를 윈도우 가상 드라이브(T:)로 연결하는 오픈소스 도구 Tele2Drive의 설치·설정·활용·주의사항 실무 매뉴얼 (A4 3페이지) | [MD 보기](pc-windows/tele2drive/Tele2Drive_매뉴얼.md) | [PDF 보기](pc-windows/tele2drive/Tele2Drive_매뉴얼.pdf) |
-| 생활 · 레시피 | **초간단 레시피 모음 5종** | ① 에어프라이어 '액체 반죽' 피자 ② 치즈크러스트 또띠아 피자 ③ 4칸 접기 파라타 토스트 ④ 라이스페이퍼 미니 피자 ⑤ 감자 베이스 닭가슴살 피자 — 재료·만드는 법·팁·출처 YouTube 링크 (A4 3페이지, 반 장 절취 출력용) | [MD 보기](life-recipes/airfryer-recipes/초간단_레시피_모음.md) | [PDF 보기](life-recipes/airfryer-recipes/초간단_레시피_모음_A4.pdf) |
+| 생활 · 레시피 | **초간단 레시피 모음 6종** | ① 에어프라이어 '액체 반죽' 피자 ② 치즈크러스트 또띠아 피자 ③ 4칸 접기 파라타 토스트 ④ 라이스페이퍼 미니 피자 ⑤ 감자 베이스 닭가슴살 피자 ⑥ 시판 국수 장국 볶음우동 — 재료·만드는 법·팁·출처 (A4 3페이지, 반 장 절취 출력용) | [MD 보기](life-recipes/airfryer-recipes/초간단_레시피_모음.md) | [PDF 보기](life-recipes/airfryer-recipes/초간단_레시피_모음_A4.pdf) |
 | 생활 · 장보기 | **코스트코 · 트레이더스 고기 가격 비교표** | 코스트코 정육 20품목 · 트레이더스 홀세일 클럽 정육 19품목을 돼지고기/소고기로 나눠 100g · 600g(1근) · 1kg 환산 가격으로 비교 (2026년 8~9월 매장 확인 기준, A4 2페이지) | [MD 보기](life-recipes/meat-price-comparison/코스트코_트레이더스_고기_가격비교.md) | [PDF 보기](life-recipes/meat-price-comparison/코스트코_트레이더스_고기_가격비교_A4.pdf) |
 
 ---
@@ -65,13 +65,14 @@ Leo-manuals/
 
 ### 🍕 생활 · 레시피
 
-- **[초간단 레시피 모음 5종](life-recipes/airfryer-recipes/초간단_레시피_모음.md)** ([PDF](life-recipes/airfryer-recipes/초간단_레시피_모음_A4.pdf))
+- **[초간단 레시피 모음 6종](life-recipes/airfryer-recipes/초간단_레시피_모음.md)** ([PDF](life-recipes/airfryer-recipes/초간단_레시피_모음_A4.pdf))
   - ① 에어프라이어 '액체 반죽' 피자 — Airfryer Küche (<https://www.youtube.com/watch?v=PPiLr9oC4n8>)
   - ② 치즈크러스트 또띠아 피자 — 갱스홈쿡 (<https://www.youtube.com/shorts/0rYIheoZeNc>)
   - ③ 4칸 접기 파라타 토스트 — 맛도리팸 레시피 (<https://www.youtube.com/shorts/1RL8N6wTrTI>)
   - ④ 라이스페이퍼 미니 피자 — 뚜나나 (<https://www.youtube.com/shorts/51CN0X_zTb4>)
   - ⑤ 감자 베이스 닭가슴살 피자 — Culinary Masterpieces (<https://www.youtube.com/watch?v=KPqSQxiX8fA>)
-  - PDF는 A4 3페이지로, 페이지 가운데 절취선을 따라 잘라 반 장씩 레시피 카드로 쓸 수 있습니다. (3페이지 하단은 여백)
+  - ⑥ 시판 국수 장국 볶음우동 — 사용자 제공 레시피 (영상 출처 없음)
+  - PDF는 A4 3페이지로, 페이지 가운데 절취선을 따라 잘라 반 장씩 레시피 카드로 쓸 수 있습니다. (3페이지 상·하단 모두 레시피 6종으로 채움)
 
 ### 🥩 생활 · 장보기
 
